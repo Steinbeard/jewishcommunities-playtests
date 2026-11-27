@@ -1,5 +1,27 @@
 [
   {
+    "id": "court-role-icons",
+    "file": "court-role-icons.png",
+    "source": "kehillah-court-position-icons-full.png",
+    "label": "Court-position role icons",
+    "title": "Trades have their own role badges.",
+    "alt": "Native Court positions panel with real role icons for Market Steward, Master Dyer and Master Goldsmith, replacing pink missing-texture checkerboards.",
+    "body": "The business roles now use their profession artwork from the Quarter. Market Steward, Master Dyer and Master Goldsmith all render their role badges in the native Court panel. The posts are vacant in this capture.",
+    "stage": "Role-icon live check",
+    "note": "Representative native-role rendering passed with no new graphics or tooltip errors. All twelve business texture files are source-validated. Three older role textures were also supplied after this capture; those additional roles were source-checked rather than live-tested."
+  },
+  {
+    "id": "business-heading-icons",
+    "file": "business-heading-icons.png",
+    "source": "kehillah-business-heading-icons-full.png",
+    "label": "Business heading icons",
+    "title": "Recognize the trade at a glance.",
+    "alt": "Businesses tab with matching profession icons in the Market and Dyers’ Workshop headings, fitting alongside their labels and appointment controls.",
+    "body": "The roster uses the same artwork as the court role. Market and Dyers’ Workshop heading icons fit alongside their names, with clear vacancy status and appointment controls below.",
+    "stage": "Role-icon live check",
+    "note": "Actual game-window capture from the icon check. The displayed Market and Dyers headings passed inspection without overlap or missing textures. Open the full-resolution image for the small glyphs."
+  },
+  {
     "id": "polished-businesses",
     "file": "businesses-polished.png",
     "source": "kehillah-live-businesses-domainroute.png",
