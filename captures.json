@@ -1,5 +1,16 @@
 [
   {
+    "id": "compact-businesses-nov28",
+    "file": "nov28-compact-businesses.png",
+    "source": "kehillah-business-inset-2026-11-28-full.png",
+    "label": "Compact business management",
+    "title": "Four trades, one clear decision.",
+    "alt": "Final November 28 Communal economy pane showing all four businesses, one available household, readable staffing forecasts, bright profession symbols and fully inset Appoint buttons.",
+    "body": "All four initial businesses fit in one view. The available-household count explains the choice, built-tier forecasts show the payoff, and the action buttons have a visible margin before the Quarter scene.",
+    "stage": "28 November · Final inset retest",
+    "note": "The header and close control are separate. Forecasts and all four Appoint borders passed live inspection in this final layout. Occupied portrait and Replace/Dismiss layout were verified in the preceding pass; the final retest made no appointment."
+  },
+  {
     "id": "gold-professions-nov28",
     "file": "nov28-gold-court-roles.png",
     "source": "kehillah-visual-economy-court-full.png",
@@ -163,5 +174,16 @@
     "body": "The console probe calls the same native interface helper as the alert click and opens the owned Quarter.",
     "note": "This verifies the native view call only. It does not prove that the staffing icon was visible or manually clicked; those checks remain unrun. Captured before role icons.",
     "stage": "Native interface probe"
+  },
+  {
+    "id": "compact-inset-review-nov28",
+    "file": "nov28-first-compact-pass.png",
+    "source": "kehillah-visual-economy-businesses-full.png",
+    "label": "Intermediate spacing review",
+    "title": "The last spacing issue was caught at full resolution.",
+    "alt": "Initial November 28 compact pane showing four trades and forecasts, with Appoint button borders still close to the scene edge before the final inset correction.",
+    "body": "The first compact pass fixed the header, density and icon contrast. Full-resolution review still found action borders too close to the scene. The final capture at the top shows the corrected inset.",
+    "stage": "28 November · Intermediate review",
+    "note": "Historical intermediate image. The helper tooltip overlays the map rather than the business rows. This is intentionally preserved as evidence of the issue found and corrected during iteration."
   }
 ]
