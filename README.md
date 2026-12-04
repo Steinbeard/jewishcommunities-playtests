@@ -12,3 +12,4 @@ This repository hosts the static gallery; it contains no CK3 implementation.
 
 2026-12-01: added the workplace side panel live check (Sonnet tester), above the wide manager it replaces.
 2026-12-01: added the Community Economy overview captures.
+2026-12-03: added the CK3 1.21.1 port live check (Sonnet tester).
