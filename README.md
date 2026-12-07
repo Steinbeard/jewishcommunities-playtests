@@ -13,3 +13,5 @@ This repository hosts the static gallery; it contains no CK3 implementation.
 2026-12-01: added the workplace side panel live check (Sonnet tester), above the wide manager it replaces.
 2026-12-01: added the Community Economy overview captures.
 2026-12-03: added the CK3 1.21.1 port live check (Sonnet tester).
+
+2026-12-06: added Community Treasury live-check captures (Terra), including native 95/5 income, public construction, contributions and the corrected successor-income refresh. All 11 originals are retained in treasury-dec06-captures.json; eight annotated images appear in the gallery.
