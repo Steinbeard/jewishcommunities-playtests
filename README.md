@@ -15,3 +15,5 @@ This repository hosts the static gallery; it contains no CK3 implementation.
 2026-12-03: added the CK3 1.21.1 port live check (Sonnet tester).
 
 2026-12-06: added Community Treasury live-check captures (Terra), including native 95/5 income, public construction, contributions and the corrected successor-income refresh. All 11 originals are retained in treasury-dec06-captures.json; eight annotated images appear in the gallery.
+
+2026-12-27: added [contracts.html](https://steinbeard.github.io/jewishcommunities-playtests/contracts.html), the rebuilt contracts scene by scene. Built by `tools/build_contracts.py` from the live-test screenshots.
